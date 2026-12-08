@@ -34,6 +34,69 @@
     - [ ] Installation des microservices localement
     - [x] Rencontre avec Louis pour potentiellement changer de projet
 
+## Semaine 7 (4 octobre - 10 octobre)
+!!! abstract "Changement de méthode"
+    - [x] Pas d'installation des microservices localement
+    - [x] Contourner les microservices et élimination de l'authentification pour travailler sur les pages
+
+## Semaine 8 (11 octobre - 17 octobre)
+!!! abstract "Debut du projet"
+    - [x] Fix tout les bugs dans Eris
+    - [x] Modification champ de texte dans la page inscription
+    - [x] Fusion de develop avec ma branche
+
+## Semaine 9 (18 octobre - 24 octobre)
+!!! abstract "Continuation du projet avec nouvelles pages"
+    - [x] Création du dashboard avec les scorecards pour les fonctionalités principales
+    - [x] Création de la page pour changement mot de passe
+
+## Semaine 10 (25 octobre - 31 octobre)
+!!! abstract "Configuration du logiciel"
+    - [x] Création du mock backend avec les mock data
+    - [x] Création et test de recherche de club avec les fictives
+
+## Semaine 11 (1 novembre - 7 novembre)
+!!! abstract "Configuration du logiciel"
+    - [x] Ajustement des champs de texte pour les informations du profil
+    - [x] Implémentation du flow de recherche de club et ajout de l'abonnement au panier
+
+## Semaine 12 (8 novembre - 14 novembre)
+!!! abstract "Début travail du paiement par cheque et recherche sur API pour adresse"
+    - [ ] Complétion du paiement par cheque
+    - [x] Recherche sur comment implémenter le feedback mise en commun(API)
+
+## Semaine 13 (15 novembre - 21 novembre)
+!!! abstract "Configuration des paiements et recherche"
+    - [ ] Complétion du paiement par cheque
+    - [ ] Complétion de l'ajout de l'API pour la recherche d'adresse
+    - [ ] Complétion du paiement via Moneris
+
+## Semaine 14 (22 novembre - 28 novembre)
+!!! abstract "Dernier codage restant"
+    - [ ] Complétion du paiement via Moneris
+    - [ ] Complétion de la gestion des co-membres
+    - [x] Complétion de l'ajout de l'API pour la recherche d'adresse
+    - [x] Complétion du paiement par cheque
+
+## Semaine 15 (29 novembre - 5 decembre)
+!!! abstract "Fin du codage et préparation mise en commun"
+    - [x] Création du GitHub pour la mise en commun
+    - [x] Ajout de ma partie sur le GitHub
+    - [x] Complétion du paiement via Moneris
+    - [x] Complétion de la gestion des co-membres
+
+## Semaine 16 (6 decembre - 12 decembre)
+!!! abstract "Phase de finalisation"
+    - [x] Finalisation du rapport
+    - [x] Finalisation mise en commun avec Michel
+    - [x] Finalisation préparation de la présentation
+
+## Semaine 17 (13 decembre - 19 decembre)
+!!! abstract "Présentation orale et remise rapport"
+    - [x] Remise du rapport final
+    - [x] Présentation finale
+
+
 ---
 
 ## Objectifs de la période
