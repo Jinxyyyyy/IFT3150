@@ -70,9 +70,11 @@ title: Vue d'ensemble du projet
 
 !!! info
     Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
+    La synthese complete est disponible dans la page [Synthese](synthese.md).
+    Les références complete sont disponible dans la page [Réferences](references.md)
 
 | Activités              | Début        | Fin          | Livrable                                    | Statut      |
 |------------------------|--------------|--------------|---------------------------------------------|-------------|
 | Ouverture de projet    | 23 aout      | 18 septembre | Proposition de projet/Définition des taches | ✅ Terminé  |
-| Codage interface       | 18 septembre | -            | Fichier de code                             | 🔄 En cours |
-| Présentation + Rapport | -            | -            | Présentation + Rapport                      | ⏳ À venir  |
+| Codage interface       | 18 septembre | 5 décembre   | Environnement isolé avec frontend + backend | ✅ Terminé |
+| Présentation + Rapport | 6 décembre   | 17 décembre  | Présentation + Rapport                      | ✅ Terminé  |
