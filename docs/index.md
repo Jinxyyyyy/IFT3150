@@ -70,7 +70,9 @@ title: Vue d'ensemble du projet
 
 !!! info
     Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
+
     La synthese complete est disponible dans la page [Synthese](synthese.md).
+
     Les références complete sont disponible dans la page [Réferences](references.md)
 
 | Activités              | Début        | Fin          | Livrable                                    | Statut      |
