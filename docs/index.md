@@ -68,7 +68,8 @@ title: Vue d'ensemble du projet
 
 ## Échéancier
 
-!!! info
+!!! info 
+
     Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
 
     La synthese complete est disponible dans la page [Synthese](synthese.md).
