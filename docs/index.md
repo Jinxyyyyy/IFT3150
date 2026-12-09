@@ -19,6 +19,16 @@ title: Vue d'ensemble du projet
     **Superviseur(s)**: Marc Saint-Pierre(développeur) et Jasmin Robert(FAAQ)  
     **Collaborateur(s):** Michel Vuu 
 
+
+!!! info 
+
+    Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
+
+    La synthese complete est disponible dans la page [Synthese](synthese.md).
+
+    Les références complete sont disponible dans la page [Réferences](references.md)
+
+
 ## Description du projet
 
 >Le projet consiste à développer une interface utilisateur pour la Fédération des astronomes amateurs du Québec (FAAQ). 
@@ -68,13 +78,6 @@ title: Vue d'ensemble du projet
 
 ## Échéancier
 
-!!! info 
-
-    Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
-
-    La synthese complete est disponible dans la page [Synthese](synthese.md).
-
-    Les références complete sont disponible dans la page [Réferences](references.md)
 
 | Activités              | Début        | Fin          | Livrable                                    | Statut      |
 |------------------------|--------------|--------------|---------------------------------------------|-------------|
