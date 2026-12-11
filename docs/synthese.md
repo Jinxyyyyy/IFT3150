@@ -10,83 +10,34 @@ title: Synthèse
     }
 </style>
 
-
-# Évaluation
-
-> :bulb: Cette page présente une vue d'ensemble du projet, depuis les études réalisées avant le développement jusqu'au bilan final.
-> Elle ne remplace pas le rapport final. Elle permet plutôt de documenter progressivement les principales décisions, réalisations et conclusions du projet.
-
-## Structure suggérée
-
-> La structure suivante est donnée à titre indicatif.  
-> Vous pouvez l’adapter selon la nature du projet.
-
 ### 1. Études préliminaires
 
-> Présentez les travaux qui ont permis de **mieux comprendre le problème et d'orienter le projet**.
->
-> Selon votre projet, cela peut notamment comprendre :
->
-> * l'analyse du contexte et du problème ;
-> * l'étude des besoins ou des utilisateurs ;
-> * l'exploration d'une base de code, de données ou d'une infrastructure existante ;
-> * l'étude de solutions, outils ou technologies existants ;
-> * des prototypes ou expérimentations exploratoires ;
-> * l'analyse de contraintes techniques ou organisationnelles ;
-> * les choix de conception ou d'approche qui en découlent.
->
-> Il ne s'agit pas de documenter toutes vos recherches, mais de présenter les éléments qui ont **réellement influencé la direction prise par le projet**.
+>Le projet vise à faciliter les interactions des membres avec la Fédération des astronomes amateurs du Québec (FAAQ), notamment la gestion de leur profil et de leur compte, la recherche de clubs, les abonnements et l’accès aux événements. L’analyse des besoins n'a pas eu besoin de se faire. Les besoins avaient déja été établi par les étudiants d'avant et principalement moi et Michel on a continuer le peu d'interface que Yassine avait déja fait. Evidemment, les besoins deja défini ont fait comprendre l’importance d’une interface claire, ainsi que de règles comme l’admissibilité à certains abonnements et la gestion de co-membres.
+
+>L’exploration du système existant a révélé une architecture composée de plusieurs services : Hauméa pour l’authentification et les comptes, Cérès pour les données des clubs et des abonnements, et Chiron pour les opérations bancaires. La difficulté à démarrer localement l’ensemble de ces services a toutefois orienté le travail vers une approche plus autonome : développer l’interface et utiliser un backend simulé pour pouvoir tester les principaux parcours sans dépendre de toute l’infrastructure.
+
+>Les choix techniques se sont donc portés sur React et TypeScript pour l’interface, des clients générés à partir de contrats d’API pour l’intégration prévue avec les services, et un backend simulé pour les essais. L’utilisation de Geoapify a également été explorée pour faciliter la saisie des adresses.L'API test de Moneris a été utiliser pour simuler des paiements.
 
 ### 2. Réalisation
 
-> Présentez les principales **contributions réalisées durant le projet**.
->
-> Selon la nature du projet, il peut s'agir par exemple :
->
-> * de fonctionnalités développées ;
-> * d'un prototype ou d'une preuve de concept ;
-> * d'une architecture ou d'une infrastructure mise en place ;
-> * d'un traitement ou d'une transformation de données ;
-> * d'une API, d'un outil ou d'un service ;
-> * d'une amélioration apportée à un système existant ;
-> * d'une expérimentation technique ;
-> * d'une démarche de conception ou de modélisation.
->
-> Présentez les éléments les plus importants ainsi que les principaux choix ayant orienté leur réalisation.
->
-> L'objectif est de montrer **ce qui a effectivement été accompli**, et non de dresser simplement la liste des tâches réalisées.
+>Le projet a permis de développer une interface web comprenant des parcours pour les membres et les clubs. On y retrouve notamment la connexion et l’inscription, les tableaux de bord, la consultation et la modification du profil, la gestion des co-membres, la recherche de clubs, la sélection d’abonnements et le panier et paiement par Moneris.
+
+>Des pages de gestion des clubs, des rôles et des événements ont aussi été développées. Des options de paiement, notamment par chèque, transfert interac et par carte dans un environnement de démonstration, ont été intégrées au parcours. L’autocomplétion d’adresse avec Geoapify a été ajoutée aux formulaires de création et de modification d’un club ainsi qu’au formulaire d’événement et aussi pour trouver l'adresse des membres des clubs.
+
+>Pour le développement, un backend simulé fournit des données et reproduit certaines opérations nécessaires à l’interface. Cette approche a permis de faire avancer et de présenter les fonctionnalités même lorsque les services réels n’étaient pas tous disponibles localement. Le backend simulé ne remplace toutefois pas une validation complète avec les services de production(validé plus tard en plus).
 
 ### 3. Évaluation
 
-> Présentez comment vous avez **vérifié, testé, évalué ou validé** les résultats du projet.
->
-> La forme de l'évaluation dépend fortement de la nature du projet. Elle peut notamment reposer sur :
->
-> * des tests fonctionnels ou automatisés ;
-> * des scénarios d'utilisation ;
-> * des tests utilisateurs ;
-> * des mesures de performance ;
-> * l'analyse de données ou de résultats ;
-> * une comparaison avec une solution existante ;
-> * des expérimentations ;
-> * une validation auprès du superviseur, d'utilisateurs ou d'un partenaire ;
-> * l'étude de cas représentatifs.
->
-> Présentez les principaux résultats obtenus et ce qu'ils permettent de conclure.
->
-> Lorsque certaines réalisations n'ont pas pu être évaluées formellement, indiquez clairement **ce qui a pu être vérifié et ce qui reste à valider**.
+> Les fonctionnalités ont été vérifiées à l’aide de compilations et de scénarios manuels dans l’application avec le backend simulé. Les vérifications effectuées dans le cadre du travail ont notamment confirmé qu’un visiteur non connecté est redirigé vers la page de connexion, a cause de l'authentification, qui elle on a mis en commentaires pour pouvoir travailler sur l'application et ont l'a réactivé pour simuler en vrai. Aussi, les champs d’adresse d’un club sont sauvegardés et relus par le backend simulé. La modification des informations personnelles fonctionnent. Le flow de recherche de club est fonctionnel aussi ainsi que le paiement par Moneris.
+
+>La compilation du frontend a réussi après les changements récents. Il n'y a eu aucune erreur bloquante. Sauf quelques message d'avertissements.
+
+>Ces vérifications ne démontrent pas que tous les parcours fonctionnent avec les services réels. Cependant, lors de notre réunion du 9 décembre Marc nous a signalé que il a merge nos branches et de son coté toute notre code fonctionnait ainsi que les paiement et API de recherche d'adresse.
 
 ### 4. Bilan
 
-> Prenez du recul sur l'ensemble du projet.
->
-> Présentez notamment :
->
-> * les principales contributions du projet ;
-> * les objectifs atteints, partiellement atteints ou non atteints ;
-> * les forces et limites du résultat obtenu ;
-> * les difficultés ou contraintes importantes rencontrées ;
-> * les apprentissages techniques ou méthodologiques réalisés ;
-> * les éléments qui mériteraient d'être poursuivis ou améliorés.
->
-> Le bilan doit permettre de comprendre **où en est réellement le projet à la fin de la session**, ce qui a été appris et quelles seraient les prochaines étapes pertinentes.
+> Le projet a produit une interface web fonctionnelle pour illustrer plusieurs besoins importants de la FAAQ, ainsi qu’un environnement simulé permettant de développer et de tester certains parcours de façon indépendante. Une contribution importante a été de poursuivre le développement malgré les difficultés de configuration des microservices, en utilisant des données et des services simulés.
+
+> Le 9 décembre durant notre réunion,Marc nous a dit qu'il a ajouter nos branches localement sur son ordinateur, l'ensemble du projet selon lui fonctionnait bel et bien. Il nous a confirmer que pour les paiements de carte de crédit(fake data) tout fonctionnait et que toutes les fonctionnalites étaient bel et bien fonctionnelles.
+
+> En somme, maintenant la FAAQ a une interface utilisateur fonctionnelle avec les principales fonctionnalités pour que des membres et des clubs peuvent l'utiliser.
